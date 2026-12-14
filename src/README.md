@@ -1,5 +1,3 @@
 # Mod files
 
-Stage the tested NewDark mod here, preserving the folder layout used by the game. Keep local bindings, saves, mission files and diagnostic logs out of the distribution.
-
-The installable package is still being prepared.
+The [installation ZIP](https://github.com/Wufiwurst/GAHUD/releases/download/v0.19.13/GAHUD_0.19.13_V42.zip) includes the Squirrel script in `GAHUD/sq_scripts/GAHUD.nut`, the database mods, language files and a key binding template.

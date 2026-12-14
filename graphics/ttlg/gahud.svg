@@ -1,0 +1,10 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="780" height="124" viewBox="0 0 780 124" font-family="Segoe UI,Arial" fill="#edc382"><rect width="100%" height="100%" fill="#172021"/><svg x="18" y="12" width="100" height="100" class="seal" viewBox="0 0 100 100" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="moonGold" x2=".35" y2="1"><stop stop-color="#fff1bc"/><stop offset=".54" stop-color="#e4b46a"/><stop offset="1" stop-color="#916437"/></linearGradient></defs>
+<circle cx="50" cy="50" r="44" fill="#0c1719" stroke="#997644"/>
+<circle cx="50" cy="50" r="40" fill="none" stroke="#d4aa65" stroke-width="1.5" stroke-dasharray="1 4.236"/>
+<g fill="url(#moonGold)"><path d="M50 0l4 9-4 9-4-9zm0 82 4 9-4 9-4-9zM0 50l9-4 9 4-9 4zm82 0 9-4 9 4-9 4Z"/>
+<path d="M59 20A30 30 0 1 0 80 54A26 26 0 0 1 59 20Z"/>
+<path d="M68 23l1.8 6.2L76 31l-6.2 1.8L68 39l-1.8-6.2L60 31l6.2-1.8Z"/></g>
+<path d="M25 67l12-9v-9l-3-4 13-21 13 21-3 4v9l12 9-6 7H33Z" fill="#101b1c"/>
+<path d="M37 45l10-17 10 17zm2 3h16v16l8 5H31l8-5z" fill="#315052" stroke="#eac381" stroke-width="1.4"/>
+<path d="M45 60v-6l2-3 2 3v6z" fill="#ffe1a0"/><path d="M47 29V17l10 3-10 3" stroke="#edc382" fill="#edc382"/></svg><text x="140" y="78" fill="#f6deaf" font-family="Palatino Linotype,Georgia" font-size="49" style="font-variant:small-caps">Garrett’s Toolbox</text><text x="742" y="71" text-anchor="end" font-size="20" letter-spacing="4" fill="#a6d6cc">GAHUD</text></svg>
