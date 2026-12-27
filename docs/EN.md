@@ -2,6 +2,15 @@
 
 Tested with Thief II and NewDark 1.29 in the first mission of the original campaign and in fan missions.
 
+## New since 0.19.22
+
+- **Drunken characters and senses:** A beer mug identifies characters marked as drunk by the game. Ear and eye icons indicate hearing and vision that differ from average: light blue = reduced, orange = above average. Normal and unknown values have no icon. Being drunk does not necessarily mean impaired senses.
+- **Non-hostility:** A hand shows the game’s configured combat policy: green = always non-hostile, yellow = non-hostile until damaged, orange = non-hostile until threatened. Such characters may still detect Garrett, become alerted or react differently through mission scripts.
+
+The additional icons can be toggled individually. They appear in a compact, gap-free row, balanced around the coloured alert dot where possible.
+
+![Actor icons](../graphics/ttlg/large/actors-en.png)
+
 ## Installation and upgrades
 
 1. Exit Thief II and back up your saved games, cam_mod.ini and user.bnd.
