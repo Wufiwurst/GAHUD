@@ -1,8 +1,8 @@
-# Garrett’s Toolbox · GAHUD 0.19.13
+# Garrett’s Toolbox · GAHUD 0.19.27
 
 **Thief II: The Metal Age · NewDark 1.29**
 
-[Download GAHUD 0.19.13 (ZIP)](https://github.com/Wufiwurst/GAHUD/releases/download/v0.19.13/GAHUD_0.19.13_V42.zip) · [Deutsche Anleitung](docs/DE.md) · [English guide](docs/EN.md) · [Changelog](CHANGELOG.md)
+[Download GAHUD 0.19.27 (ZIP)](https://github.com/Wufiwurst/GAHUD/releases/download/v0.19.27/GAHUD_0.19.27.zip) · [Deutsche Anleitung](docs/DE.md) · [English guide](docs/EN.md) · [Changelog](CHANGELOG.md)
 
 ## Deutsch
 
@@ -15,3 +15,4 @@ Entpackt das Installationspaket und kopiert den Ordner `GAHUD` neben `Thief2.exe
 Use the radar to follow nearby patrols. Open the map to retrace your route across floors and check marked loot, keys and switches. The settings menu lets you choose which information to show.
 
 Extract the installation ZIP and copy the `GAHUD` folder next to `Thief2.exe`. Follow the [guide](docs/EN.md) to enable GAHUD and assign the seven controls.
+
