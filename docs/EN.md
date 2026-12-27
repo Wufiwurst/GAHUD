@@ -1,4 +1,4 @@
-# GAHUD 0.19.13 | Thief II with NewDark 1.29
+# GAHUD 0.19.27 | Thief II with NewDark 1.29
 
 Tested with Thief II and NewDark 1.29 in the first mission of the original campaign and in fan missions.
 
@@ -12,7 +12,7 @@ Tested with Thief II and NewDark 1.29 in the first mission of the original campa
    `mod_path GAHUD`
 
    If there is an active line, append +GAHUD, for example mod_path MyMod+GAHUD. Replace any previous Toolbox entry with GAHUD. If GAHUD is already listed, leave that entry unchanged. Keep all other mods and save the file.
-5. Set up the seven controls as described below. Start a new mission and open “Toolbox - Settings”. Look for GAHUD 0.19.13 in the top left corner.
+5. Set up the seven controls as described below. Start a new mission and open “Toolbox - Settings”. Look for GAHUD 0.19.27 in the top left corner.
 
 ## Key bindings
 
