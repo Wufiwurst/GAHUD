@@ -1,4 +1,4 @@
-# GAHUD 0.19.13 | Thief II mit NewDark 1.29
+# GAHUD 0.19.27 | Thief II mit NewDark 1.29
 
 Getestet mit Thief II und NewDark 1.29 in der ersten Mission der Originalkampagne und in Fanmissionen.
 
@@ -12,7 +12,7 @@ Getestet mit Thief II und NewDark 1.29 in der ersten Mission der Originalkampagn
    `mod_path GAHUD`
 
    Gibt es schon eine aktive Zeile, hängt +GAHUD an, zum Beispiel mod_path MyMod+GAHUD. Ersetzt einen früheren Toolbox-Eintrag durch GAHUD. Steht GAHUD bereits darin, lasst den Eintrag unverändert. Behaltet alle anderen Mods bei und speichert die Datei.
-5. Richtet die sieben Tasten wie unten beschrieben ein. Startet zum Test eine neue Mission und öffnet „Toolbox - Einstellungen“. Oben links sollte GAHUD 0.19.13 stehen.
+5. Richtet die sieben Tasten wie unten beschrieben ein. Startet zum Test eine neue Mission und öffnet „Toolbox - Einstellungen“. Oben links sollte GAHUD 0.19.27 stehen.
 
 ## Tastenbelegung
 
