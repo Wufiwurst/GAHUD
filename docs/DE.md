@@ -2,6 +2,15 @@
 
 Getestet mit Thief II und NewDark 1.29 in der ersten Mission der Originalkampagne und in Fanmissionen.
 
+## Neu seit 0.19.22
+
+- **Betrunkene Personen und Sinnesleistungen:** Ein Bierkrug kennzeichnet Personen, die im Spiel als betrunken gekennzeichnet sind. Ohr und Auge zeigen vom Durchschnitt abweichende Hör- bzw. Sehfähigkeit: Hellblau = eingeschränkt, Orange = überdurchschnittlich. Normale und unbekannte Werte erhalten kein Symbol. Betrunken bedeutet nicht automatisch eingeschränkte Sinne.
+- **Friedfertigkeit:** Eine Hand zeigt die im Spiel eingestellte Kampfregel: Grün = dauerhaft friedfertig, Gelb = friedfertig bis zur Verletzung, Orange = friedfertig bis zur Bedrohung. Solche Personen können Garrett trotzdem wahrnehmen, Alarmzustände erreichen oder durch Skripte anders reagieren.
+
+Die Zusatzsymbole lassen sich einzeln deaktivieren. Sie stehen ohne Leerplätze möglichst ausgewogen neben dem farbigen Alarmpunkt.
+
+![Personensymbole](../graphics/ttlg/large/actors-de.png)
+
 ## Installation und Wechsel von älteren Versionen
 
 1. Beendet Thief II und sichert Eure Spielstände, cam_mod.ini und user.bnd.
